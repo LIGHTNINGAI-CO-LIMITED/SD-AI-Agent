@@ -1,0 +1,4 @@
+{
+  "name": "SD-AI-Agent Codex Skills",
+  "install": "python3 -m pip install --user --upgrade yamllint && python3 .cursor/validate_skills.py"
+}
